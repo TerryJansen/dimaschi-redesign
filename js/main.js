@@ -42,8 +42,8 @@
     $$('.showcase__thumb').forEach((t) => t.classList.toggle('is-active', t.dataset.key === key));
     if (LUSSO[key]) {
       $$('.swatch').forEach((s) => { const on = s.dataset.key === key; s.classList.toggle('is-active', on); s.setAttribute('aria-checked', String(on)); });
-      $('.js-colname').textContent = LUSSO[key].naam;
-      $('.js-lusso').href = LUSSO[key].url;
+      const cn = $('.js-colname'); if (cn) cn.textContent = LUSSO[key].naam;
+      const l = $('.js-lusso'); if (l) l.href = LUSSO[key].url;
     }
   }
   $$('.showcase__thumb').forEach((t) => t.addEventListener('click', () => show(t.dataset.key)));
@@ -72,6 +72,7 @@
   const state = { mat: 'cognac', cm: 18.5 };
   const fit = $('.js-fit');
   function renderFit(swap) {
+    if (!fit) return;
     const m = MAT[state.mat];
     $('.js-out').textContent = cmTxt(state.cm);
     $('.js-matname').textContent = m.kort;
