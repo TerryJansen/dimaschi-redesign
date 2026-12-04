@@ -53,12 +53,13 @@ def smooth(a, s):
 
 
 class Canvas:
-    def __init__(self, W, H, ss=1.5, pool=None):
+    def __init__(self, W, H, ss=1.5, pool=None, bg=None):
         self.W, self.H, self.ss = W, H, ss
+        self.bg = BG if bg is None else np.array(bg, np.float32) / 255.0
         self.w, self.h = int(W * ss), int(H * ss)
         y, x = np.mgrid[0:self.h, 0:self.w].astype(np.float32)
         self.x, self.y = x, y
-        col = np.broadcast_to(BG, (self.h, self.w, 3)).copy()
+        col = np.broadcast_to(self.bg, (self.h, self.w, 3)).copy()
         if pool:  # zachte lichtvlek op de vloer, randen exact de paginakleur
             px, py, sx, sy, k = pool
             g = np.exp(-(((x - px * ss) / (sx * ss)) ** 2 + ((y - py * ss) / (sy * ss)) ** 2))
@@ -89,7 +90,7 @@ class Canvas:
             v = np.clip(v, 0, None)
             v = v / (1 + 0.18 * v)
             return np.clip(v * 1.08, 0, 1) ** (1 / 1.05)
-        c = tm(c) * (BG / tm(BG))  # de vloer blijft exact de paginakleur
+        c = np.clip(tm(c) * (self.bg / tm(self.bg)), 0, 1)  # de vloer blijft exact de paginakleur
         im = Image.fromarray((c * 255 + 0.5).astype(np.uint8), 'RGB')
         im = im.resize((self.W, self.H), Image.LANCZOS)
         im.save(path, quality=86, method=6)

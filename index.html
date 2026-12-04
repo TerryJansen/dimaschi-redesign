@@ -5,216 +5,254 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Di Maschi · Handgemaakte herensieraden op polsmaat</title>
 <meta name="description" content="Handgemaakte armbanden van Italiaans leer, natuursteen en edelstaal. Op uw polsmaat gemaakt in ons atelier aan het Westerwater in Berkel en Rodenrijs.">
-<meta name="theme-color" content="#121110">
+<meta name="theme-color" content="#151514">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="css/style.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<a class="skip" href="#inhoud">Naar de inhoud</a>
+<a class="skip-link" href="#inhoud">Naar de inhoud</a>
 
-<div class="page">
-<!-- 1. Eerste scherm: het sieraad, daaronder de naam -->
-<header class="hero">
-  <div class="hero__media">
-    <img class="hero__img js-heroimg" src="img/hero.webp" width="2400" height="1300" alt="Lusso-armband van cognac gevlochten Italiaans leer met edelstalen schuiver en sluiting, op een donkere ondergrond" fetchpriority="high">
-    <nav class="nav" aria-label="Hoofdmenu">
-      <a href="#lusso">Collectie</a>
-      <a href="#op-maat">Op maat</a>
-      <a href="#atelier">Atelier</a>
-      <a href="#winkel">Winkel</a>
-    </nav>
+<!-- Aankondiging -->
+<div class="announce" role="region" aria-label="Aankondiging">
+  <div class="announce__track">
+    <p class="announce__msg is-active">Elke armband op uw polsmaat gemaakt</p>
+    <p class="announce__msg">Met de hand gemaakt in Berkel en Rodenrijs</p>
+    <p class="announce__msg">Persoonlijk advies in de winkel aan het Westerwater</p>
   </div>
-  <div class="hero__band">
-    <div class="hero__row">
-      <p class="hero__lead">Herensieraden van Italiaans leer, natuursteen en edelstaal. Met de hand gemaakt, op uw polsmaat.</p>
-      <a class="btn" href="#op-maat">Stel uw armband samen</a>
+</div>
+
+<!-- Kop -->
+<header class="header js-header">
+  <div class="header__inner">
+    <nav class="header__left" aria-label="Hoofdmenu">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="#lusso">Lusso</a></li>
+        <li><a class="nav__link" href="#collectie">Collectie</a></li>
+        <li><a class="nav__link" href="#op-maat">Op maat</a></li>
+        <li><a class="nav__link" href="#atelier">Atelier</a></li>
+      </ul>
+    </nav>
+    <a class="logo" href="#inhoud" aria-label="Di Maschi, naar boven">Di Maschi</a>
+    <div class="header__right">
+      <a class="nav__link" href="#winkel">Winkel</a>
+      <a class="btn btn--dark btn--sm" href="https://www.dimaschi.nl/">Webwinkel</a>
     </div>
-    <h1 class="hero__name js-name">Di Maschi</h1>
   </div>
 </header>
 
 <main id="inhoud">
 
-<!-- 2. Wat de naam betekent -->
-<section class="intro grid" aria-labelledby="intro-h">
-  <div class="intro__text">
-    <h2 class="h2 reveal" id="intro-h">Van de mannen</h2>
-    <p class="statement reveal">Di Maschi is Italiaans voor ‘van de mannen’. Elk stuk maken wij met de hand, op de centimeter die u ons geeft.</p>
-    <p class="intro__body reveal">We werken met Italiaans leer, echte natuursteen en halfedelsteen, en edelstaal dat mooi blijft. Geen voorraad in drie maten: uw armband wordt pas gemaakt als u hem bestelt.</p>
+<!-- 1. Hero -->
+<section class="hero" aria-labelledby="hero-h">
+  <div class="hero__media"><img class="cover" src="img/hero.webp" width="2400" height="1300" alt="Lusso-armband van cognac gevlochten Italiaans leer met edelstalen schuiver" fetchpriority="high"></div>
+  <div class="hero__content container">
+    <h1 class="hero__title" id="hero-h">Handgemaakt, op uw pols gemaakt.</h1>
+    <p class="hero__text">Herensieraden van Italiaans leer, natuursteen en edelstaal, gemaakt in ons atelier in Berkel en Rodenrijs.</p>
+    <a class="btn btn--light" href="#lusso">Ontdek de Lusso</a>
   </div>
-  <figure class="intro__fig reveal img-in">
-    <img src="img/bead.webp" width="800" height="800" loading="lazy" alt="Een kraal tijgeroog van dichtbij, met goudkleurige banden in de steen">
-  </figure>
-  <p class="intro__note small reveal">Tijgeroog, een van de natuurstenen die wij rijgen. Elke kraal heeft zijn eigen tekening, dus geen twee armbanden zijn gelijk.</p>
 </section>
 
-<!-- 3. Uitgelicht: Lusso, met kleurkeuze -->
-<section class="show" id="lusso" aria-labelledby="lusso-h">
-  <div class="show__bg" aria-hidden="true">
-    <img class="show__macro is-on" data-col="cognac" src="img/macro-cognac.webp" width="2400" height="1350" loading="lazy" alt="">
-    <img class="show__macro" data-col="zwart" src="img/macro-zwart.webp" width="2400" height="1350" loading="lazy" alt="">
-    <img class="show__macro" data-col="blauw" src="img/macro-blauw.webp" width="2400" height="1350" loading="lazy" alt="">
-  </div>
-  <div class="show__card reveal">
-    <h2 class="show__title" id="lusso-h">Lusso</h2>
-    <p class="show__sub">10 mm gevlochten Italiaans leer, edelstalen schuiver en sluiting</p>
-    <div class="swap" role="radiogroup" aria-label="Kleur van het leer">
-      <button type="button" role="radio" aria-checked="false" data-col="zwart">Zwart</button>
-      <button type="button" role="radio" aria-checked="true" data-col="cognac">Cognac</button>
-      <button type="button" role="radio" aria-checked="false" data-col="blauw">Blauw</button>
+<!-- 2. Productshowcase -->
+<section class="section" id="lusso" aria-labelledby="lusso-h">
+  <div class="container showcase__grid">
+    <div class="showcase__gallery reveal">
+      <div class="showcase__stage">
+        <img class="showcase__img is-active" data-key="cognac" src="img/show-cognac.webp" width="1200" height="1500" alt="Lusso in cognac leer">
+        <img class="showcase__img" data-key="zwart" src="img/show-zwart.webp" width="1200" height="1500" alt="Lusso in zwart leer" loading="lazy">
+        <img class="showcase__img" data-key="blauw" src="img/show-blauw.webp" width="1200" height="1500" alt="Lusso in blauw leer" loading="lazy">
+        <img class="showcase__img" data-key="detail" src="img/show-detail.webp" width="1200" height="1500" alt="Detail van de edelstalen sluiting op het gevlochten leer" loading="lazy">
+        <span class="showcase__tag">Op maat gemaakt</span>
+      </div>
+      <div class="showcase__thumbs" role="group" aria-label="Beelden van de Lusso">
+        <button class="showcase__thumb is-active" data-key="cognac" aria-label="Cognac"><img src="img/show-cognac.webp" width="1200" height="1500" alt="" loading="lazy"></button>
+        <button class="showcase__thumb" data-key="zwart" aria-label="Zwart"><img src="img/show-zwart.webp" width="1200" height="1500" alt="" loading="lazy"></button>
+        <button class="showcase__thumb" data-key="blauw" aria-label="Blauw"><img src="img/show-blauw.webp" width="1200" height="1500" alt="" loading="lazy"></button>
+        <button class="showcase__thumb" data-key="detail" aria-label="Detail van de sluiting"><img src="img/show-detail.webp" width="1200" height="1500" alt="" loading="lazy"></button>
+      </div>
     </div>
-    <img class="show__whole js-whole" src="img/product-cognac.webp" width="1200" height="1200" loading="lazy" alt="De hele Lusso-armband in cognac">
-    <p class="show__price">€ 39,95 <span>inclusief btw</span></p>
-    <a class="btn btn--dark btn--block js-lusso" href="https://www.dimaschi.nl/a-58014645/zilveren-armbanden/lusso-cognac-leren-armband/">Bestel de Lusso</a>
-  </div>
-</section>
-
-<!-- 4. Op maat: de levende armband -->
-<section class="fit grid" id="op-maat" aria-labelledby="fit-h">
-  <div class="fit__controls">
-    <h2 class="h2 reveal" id="fit-h">Op uw pols gemaakt</h2>
-    <p class="reveal">Leg een touwtje om uw pols, niet te strak, en meet het langs een liniaal. Tel er niets bij op: wij doen de rest. Kies hieronder uw maat en uw materiaal.</p>
-    <form class="tool reveal" aria-label="Stel uw armband samen" onsubmit="return false">
-      <div class="tool__size">
-        <output class="tool__num js-out" for="pols">18,5 cm</output>
-        <input id="pols" type="range" min="14" max="24" step="0.5" value="18.5" aria-describedby="pols-hint">
-        <label for="pols">Uw polsmaat</label>
-        <p id="pols-hint" class="small muted">Van 14 tot 24 cm. Een afwijkende maat zet u bij de opmerkingen in de webwinkel.</p>
+    <div class="showcase__info reveal">
+      <p class="showcase__eyebrow">Gevlochten Italiaans leer</p>
+      <h2 class="showcase__title" id="lusso-h">De Lusso</h2>
+      <p class="showcase__price">€ 39,95 <span class="muted small">inclusief btw</span></p>
+      <p class="showcase__text">Een stoere armband van 10 mm gevlochten Italiaans leer, met zilverkleurige versiering, een edelstalen merkschuiver en een edelstalen sluiting. We maken hem pas als u hem bestelt, precies op uw polsmaat.</p>
+      <p class="pdp__label">Kleur: <span class="js-colname">Cognac</span></p>
+      <div class="swatches swatches--lg" role="radiogroup" aria-label="Kleur van het leer">
+        <button class="swatch" role="radio" aria-checked="false" data-key="zwart" style="--sw:#1f1b19" aria-label="Zwart"></button>
+        <button class="swatch is-active" role="radio" aria-checked="true" data-key="cognac" style="--sw:#8f4f22" aria-label="Cognac"></button>
+        <button class="swatch" role="radio" aria-checked="false" data-key="blauw" style="--sw:#22355a" aria-label="Blauw"></button>
       </div>
-      <fieldset class="mats">
-        <legend>Materiaal</legend>
-        <label><input type="radio" name="mat" value="zwart"><img src="img/product-zwart.webp" width="1200" height="1200" alt="" loading="lazy"><span>Leer, zwart</span></label>
-        <label><input type="radio" name="mat" value="cognac" checked><img src="img/product-cognac.webp" width="1200" height="1200" alt="" loading="lazy"><span>Leer, cognac</span></label>
-        <label><input type="radio" name="mat" value="blauw"><img src="img/product-blauw.webp" width="1200" height="1200" alt="" loading="lazy"><span>Leer, blauw</span></label>
-        <label><input type="radio" name="mat" value="onyx"><img src="img/product-onyx.webp" width="1200" height="1200" alt="" loading="lazy"><span>Onyx</span></label>
-        <label><input type="radio" name="mat" value="tijgeroog"><img src="img/product-tijgeroog.webp" width="1200" height="1200" alt="" loading="lazy"><span>Tijgeroog</span></label>
-        <label><input type="radio" name="mat" value="lava"><img src="img/product-lava.webp" width="1200" height="1200" alt="" loading="lazy"><span>Lavasteen</span></label>
-      </fieldset>
-      <p class="tool__result js-result">Lusso, cognac leer, gemaakt op 18,5 cm.</p>
-      <div class="tool__actions">
-        <a class="btn js-order" href="https://www.dimaschi.nl/a-58014645/zilveren-armbanden/lusso-cognac-leren-armband/">Bestel in de webwinkel</a>
-        <a class="link js-mail" href="mailto:info@dimaschi.nl">Of mail ons uw maat</a>
-      </div>
-    </form>
-  </div>
-  <figure class="fit__stage">
-    <img class="fit__img js-fit" src="img/product-cognac.webp" width="1200" height="1200" alt="Voorbeeld van uw armband">
-    <figcaption class="small muted js-fitcap">Getoond op 18,5 cm. De armband groeit mee met uw maat.</figcaption>
-  </figure>
-</section>
-
-<!-- 5. Hoe hij ontstaat -->
-<section class="make grid" id="atelier" aria-labelledby="make-h">
-  <h2 class="h2 make__h reveal" id="make-h">Zo ontstaat uw armband</h2>
-  <figure class="make__a reveal img-in"><img src="img/detail-braid.webp" width="900" height="1200" loading="lazy" alt="Close-up van zwart gevlochten leer"></figure>
-  <p class="make__ta reveal"><strong>Eerst het leer.</strong> We snijden Italiaans leer op uw lengte en vlechten het met de hand, streng over streng, tot een vaste vlecht van 10 mm.</p>
-  <figure class="make__b reveal img-in"><img src="img/detail-clasp.webp" width="1200" height="1200" loading="lazy" alt="Edelstalen sluiting op cognac gevlochten leer"></figure>
-  <p class="make__tb reveal"><strong>Dan het staal.</strong> Een edelstalen sluiting en merkschuiver, en DQ-metaal dat mooi blijft. Het slot gaat makkelijk open, als u eenmaal weet hoe.</p>
-  <figure class="make__c reveal img-in"><img src="img/stage-tijgeroog.webp" width="1600" height="1000" loading="lazy" alt="Armband van tijgeroog met een edelstalen kraal"></figure>
-  <p class="make__tc reveal"><strong>Of de steen.</strong> Voor natuursteen rijgen we kralen van 100% natuur- of halfedelsteen, met edelstalen tussenstukken, op dezelfde maat.</p>
-</section>
-
-<!-- 6. De collectie als index -->
-<section class="index grid" id="collectie" aria-labelledby="col-h">
-  <h2 class="index__h reveal" id="col-h">De collectie</h2>
-  <div class="index__col reveal">
-    <h3>Leren armbanden</h3>
-    <ul>
-      <li><a href="https://www.dimaschi.nl/a-58014816/zilveren-armbanden/lusso-black-leren-armband-a/" data-d="Lusso in zwart leer. € 39,95.">Lusso zwart</a></li>
-      <li><a href="https://www.dimaschi.nl/a-58014645/zilveren-armbanden/lusso-cognac-leren-armband/" data-d="Lusso in cognac leer. € 39,95.">Lusso cognac</a></li>
-      <li><a href="https://www.dimaschi.nl/a-58014981/zilveren-armbanden/lusso-blue-leren-armband-b/" data-d="Lusso in blauw leer. € 39,95.">Lusso blauw</a></li>
-      <li><a href="https://www.dimaschi.nl/" data-d="Italiaans leer met zilverkleurig edelstaal.">Met zilverkleurig staal</a></li>
-      <li><a href="https://www.dimaschi.nl/" data-d="Italiaans leer met goudkleurig edelstaal.">Met goudkleurig staal</a></li>
-    </ul>
-    <p class="index__sum small muted">Italiaans leer, op maat gevlochten.</p>
-  </div>
-  <div class="index__col reveal">
-    <h3>Natuursteen</h3>
-    <ul>
-      <li><a href="https://www.dimaschi.nl/c-5053921/natuurstenen-armbanden/" data-d="100% natuur- of halfedelsteen, zilverkleurige details.">Met zilverkleurige details</a></li>
-      <li><a href="https://www.dimaschi.nl/c-5053921/natuurstenen-armbanden/" data-d="Dezelfde stenen, met goudkleurige details.">Met goudkleurige details</a></li>
-      <li><a href="https://www.dimaschi.nl/c-5053921/natuurstenen-armbanden/" data-d="Diep zwart en hoogglanzend.">Onyx</a></li>
-      <li><a href="https://www.dimaschi.nl/c-5053921/natuurstenen-armbanden/" data-d="Goud en bruin, met een zijdeachtige glans.">Tijgeroog</a></li>
-      <li><a href="https://www.dimaschi.nl/c-5053921/natuurstenen-armbanden/" data-d="Mat en poreus, licht van gewicht.">Lavasteen</a></li>
-    </ul>
-    <p class="index__sum small muted">Alleen topkwaliteit steen.</p>
-  </div>
-  <div class="index__col reveal">
-    <h3>Ook van ons</h3>
-    <ul>
-      <li><a href="https://www.dimaschi.nl/" data-d="Edelstalen kettingen voor elke dag.">Kettingen</a></li>
-      <li><a href="https://www.dimaschi.nl/a-67008982/riemen/heren-riem-45mm-blauw/" data-d="45 mm, echt leer uit één huid, krokoprint in vijf kleuren. Op lengte gemaakt. € 59,95.">Riemen</a></li>
-      <li><a href="https://www.dimaschi.nl/" data-d="Weet u zijn maat niet? Dan geeft hij die zelf door.">Cadeaubon</a></li>
-      <li><a href="https://www.dimaschi.nl/" data-d="Hetzelfde handwerk, voor haar.">Di Donne, voor dames</a></li>
-    </ul>
-    <p class="index__sum small muted">Riemen, kettingen en cadeaus.</p>
-  </div>
-  <p class="index__desc js-desc" aria-live="polite">Wijs een stuk aan voor meer over het materiaal.</p>
-</section>
-
-<!-- 7. De maker -->
-<section class="about grid" aria-labelledby="about-h">
-  <ul class="about__facts small reveal">
-    <li>Berkel en Rodenrijs</li>
-    <li>Sinds 2019</li>
-    <li><a href="mailto:info@dimaschi.nl">info@dimaschi.nl</a></li>
-  </ul>
-  <div class="about__text reveal">
-    <h2 class="about__h" id="about-h">De maker</h2>
-    <p class="about__p"><img class="about__cap" src="img/detail-braid.webp" width="900" height="1200" loading="lazy" alt="Gevlochten leer uit het atelier"><strong>Massie</strong> maakt sieraden voor mannen die stoer zijn en blijven. Zijn roepnaam gaf het merk zijn naam.</p>
-    <p class="about__body">Hij vlecht, rijgt en monteert elk stuk zelf, op de maat die u doorgeeft. In de winkel aan het Westerwater meet hij graag samen met u uw pols, en kiest u uw leer of steen in het echt.</p>
+      <ul class="showcase__specs">
+        <li>100% Italiaans leer, 10 mm</li>
+        <li>Edelstalen schuiver en sluiting</li>
+        <li>DQ-metaal dat mooi blijft</li>
+        <li>Op uw polsmaat gemaakt</li>
+      </ul>
+      <a class="btn btn--dark btn--block btn--lg js-lusso" href="https://www.dimaschi.nl/a-58014645/zilveren-armbanden/lusso-cognac-leren-armband/">Bestellen · € 39,95</a>
+      <a class="showcase__more" href="#op-maat">Eerst uw pols meten</a>
+      <p class="showcase__trust">Persoonlijk advies nodig? Kom langs in de winkel aan het Westerwater.</p>
+    </div>
   </div>
 </section>
 
-<!-- 8. Goed om te weten -->
-<section class="know grid" aria-labelledby="know-h">
-  <h2 class="h2 know__h reveal" id="know-h">Goed om te weten</h2>
-  <div class="know__item reveal">
-    <h3>Het slot openen</h3>
-    <p>We werken met de beste en makkelijkste sloten. Even kijken hoe het gaat, daarna is het een plezier om te dragen.</p>
-    <a class="link" href="https://www.dimaschi.nl/c-5053925/openen-armband/">Zo opent u het slot</a>
+<!-- 3. Collectie-carrousel -->
+<section class="section" id="collectie" aria-labelledby="col-h">
+  <div class="container section-head">
+    <h2 class="h2" id="col-h">De collectie</h2>
+    <div class="carousel-nav">
+      <button class="icon-btn icon-btn--round js-prev" aria-label="Vorige"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+      <button class="icon-btn icon-btn--round js-next" aria-label="Volgende"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+    </div>
   </div>
-  <div class="know__item reveal">
-    <h3>Uw maat</h3>
-    <p>Geef de gemeten polsmaat door, zonder iets erbij op te tellen. Een afwijkende maat zet u bij de opmerkingen.</p>
-    <a class="link" href="https://www.dimaschi.nl/c-5053924/polsmaat-meten/">Polsmaat meten, met voorbeelden</a>
+  <div class="carousel js-carousel">
+    <article class="card reveal"><a class="card__media" href="https://www.dimaschi.nl/a-58014645/zilveren-armbanden/lusso-cognac-leren-armband/"><img class="card__img" src="img/card-cognac.webp" width="1000" height="1250" alt="Lusso cognac" loading="lazy"><span class="badge">Op maat</span></a><div class="card__info"><h3 class="card__title">Lusso cognac</h3><p class="card__sub">Italiaans leer, 10 mm</p><p class="price">€ 39,95</p></div></article>
+    <article class="card reveal"><a class="card__media" href="https://www.dimaschi.nl/a-58014816/zilveren-armbanden/lusso-black-leren-armband-a/"><img class="card__img" src="img/card-zwart.webp" width="1000" height="1250" alt="Lusso zwart" loading="lazy"><span class="badge">Op maat</span></a><div class="card__info"><h3 class="card__title">Lusso zwart</h3><p class="card__sub">Italiaans leer, 10 mm</p><p class="price">€ 39,95</p></div></article>
+    <article class="card reveal"><a class="card__media" href="https://www.dimaschi.nl/a-58014981/zilveren-armbanden/lusso-blue-leren-armband-b/"><img class="card__img" src="img/card-blauw.webp" width="1000" height="1250" alt="Lusso blauw" loading="lazy"><span class="badge">Op maat</span></a><div class="card__info"><h3 class="card__title">Lusso blauw</h3><p class="card__sub">Italiaans leer, 10 mm</p><p class="price">€ 39,95</p></div></article>
+    <article class="card reveal"><a class="card__media" href="https://www.dimaschi.nl/c-5053921/natuurstenen-armbanden/"><img class="card__img" src="img/card-tijgeroog.webp" width="1000" height="1250" alt="Armband van tijgeroog" loading="lazy"></a><div class="card__info"><h3 class="card__title">Tijgeroog</h3><p class="card__sub">Natuursteen, edelstalen details</p><p class="price">Bekijk in de webwinkel</p></div></article>
+    <article class="card reveal"><a class="card__media" href="https://www.dimaschi.nl/c-5053921/natuurstenen-armbanden/"><img class="card__img" src="img/card-onyx.webp" width="1000" height="1250" alt="Armband van onyx" loading="lazy"></a><div class="card__info"><h3 class="card__title">Onyx</h3><p class="card__sub">Natuursteen, edelstalen details</p><p class="price">Bekijk in de webwinkel</p></div></article>
+    <article class="card reveal"><a class="card__media" href="https://www.dimaschi.nl/c-5053921/natuurstenen-armbanden/"><img class="card__img" src="img/card-lava.webp" width="1000" height="1250" alt="Armband van lavasteen" loading="lazy"></a><div class="card__info"><h3 class="card__title">Lavasteen</h3><p class="card__sub">Natuursteen, edelstalen details</p><p class="price">Bekijk in de webwinkel</p></div></article>
   </div>
-  <div class="know__item reveal">
-    <h3>Verzenden en retour</h3>
-    <p>De voorwaarden voor verzenden en retourneren staan in de webwinkel. Twijfelt u, mail ons gerust.</p>
-    <a class="link" href="https://www.dimaschi.nl/">Naar de voorwaarden</a>
+</section>
+
+<!-- 4. Verhaal over een donker beeld -->
+<section class="story-film" id="atelier" aria-labelledby="story-h">
+  <div class="story-film__media"><img class="cover" src="img/story.webp" width="2400" height="1350" alt="" loading="lazy"></div>
+  <div class="story-film__inner">
+    <div class="story-film__head reveal">
+      <p class="story-film__eyebrow">Di Maschi: ‘van de mannen’</p>
+      <h2 class="story-film__title" id="story-h">Met de hand, op maat</h2>
+      <p class="story-film__text">Massie werkt met heel veel Italiaans leer, en zijn roepnaam gaf het merk zijn naam. In het atelier aan het Westerwater wordt elk stuk zelf gevlochten, geregen en afgewerkt.</p>
+      <a class="story-film__link" href="https://www.dimaschi.nl/c-5706657/over-ons/">Lees ons verhaal</a>
+    </div>
+    <ol class="story-film__steps">
+      <li class="story-film__step reveal"><p class="story-film__num">Stap een</p><h3 class="story-film__step-title">Uw maat</h3><p>U meet uw pols met een touwtje en geeft de maat door. U telt er niets bij op.</p></li>
+      <li class="story-film__step reveal"><p class="story-film__num">Stap twee</p><h3 class="story-film__step-title">Het leer</h3><p>We kiezen het Italiaanse leer of de natuursteen en snijden op uw lengte.</p></li>
+      <li class="story-film__step reveal"><p class="story-film__num">Stap drie</p><h3 class="story-film__step-title">Vlechten</h3><p>Streng over streng met de hand gevlochten, of kraal voor kraal geregen.</p></li>
+      <li class="story-film__step reveal"><p class="story-film__num">Stap vier</p><h3 class="story-film__step-title">Afwerken</h3><p>Edelstalen sluiting en schuiver erop, en klaar om jaren te dragen.</p></li>
+    </ol>
   </div>
-  <div class="know__item reveal">
-    <h3>Riemen op lengte</h3>
-    <p>Echt leer uit één huid, 45 mm breed, in cognac, blauw, groen, donkerbruin en zwart. In hele lengtes, op maat gemaakt.</p>
-    <a class="link" href="https://www.dimaschi.nl/a-67008982/riemen/heren-riem-45mm-blauw/">Bekijk de riemen</a>
+</section>
+
+<!-- 5. Op maat: de armband groeit mee -->
+<section class="section" id="op-maat" aria-labelledby="fit-h">
+  <div class="container story__grid">
+    <figure class="story__media fit__media reveal">
+      <img class="fit__img js-fit" src="img/card-cognac.webp" width="1000" height="1250" alt="Voorbeeld van uw armband">
+      <figcaption class="fit__cap js-fitcap">Getoond op 18,5 cm</figcaption>
+    </figure>
+    <div class="story__text reveal">
+      <p class="showcase__eyebrow">Stel uw armband samen</p>
+      <h2 class="h1" id="fit-h">Op uw pols gemaakt</h2>
+      <p class="rte">Leg een touwtje om uw pols, niet te strak, en meet het langs een liniaal. Kies hieronder uw maat en uw materiaal: de armband groeit mee.</p>
+      <form class="tool" aria-label="Stel uw armband samen" onsubmit="return false">
+        <div class="tool__size">
+          <div class="tool__row"><label for="pols">Polsmaat</label><output class="tool__num js-out" for="pols">18,5 cm</output></div>
+          <input id="pols" type="range" min="14" max="24" step="0.5" value="18.5" aria-describedby="pols-hint">
+          <p id="pols-hint" class="small muted">Van 14 tot 24 cm. Een afwijkende maat zet u bij de opmerkingen in de webwinkel.</p>
+        </div>
+        <fieldset class="mats">
+          <legend class="pdp__label">Materiaal: <span class="js-matname">Leer, cognac</span></legend>
+          <label><input type="radio" name="mat" value="zwart"><img src="img/card-zwart.webp" width="1000" height="1250" alt="" loading="lazy"><span>Zwart</span></label>
+          <label><input type="radio" name="mat" value="cognac" checked><img src="img/card-cognac.webp" width="1000" height="1250" alt="" loading="lazy"><span>Cognac</span></label>
+          <label><input type="radio" name="mat" value="blauw"><img src="img/card-blauw.webp" width="1000" height="1250" alt="" loading="lazy"><span>Blauw</span></label>
+          <label><input type="radio" name="mat" value="onyx"><img src="img/card-onyx.webp" width="1000" height="1250" alt="" loading="lazy"><span>Onyx</span></label>
+          <label><input type="radio" name="mat" value="tijgeroog"><img src="img/card-tijgeroog.webp" width="1000" height="1250" alt="" loading="lazy"><span>Tijgeroog</span></label>
+          <label><input type="radio" name="mat" value="lava"><img src="img/card-lava.webp" width="1000" height="1250" alt="" loading="lazy"><span>Lava</span></label>
+        </fieldset>
+        <p class="tool__result js-result">Lusso, cognac leer, op 18,5 cm.</p>
+        <a class="btn btn--dark btn--block btn--lg js-order" href="https://www.dimaschi.nl/a-58014645/zilveren-armbanden/lusso-cognac-leren-armband/">Bestel in de webwinkel</a>
+        <a class="showcase__more js-mail" href="mailto:info@dimaschi.nl">Of mail ons uw maat</a>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- 6. De details -->
+<section class="section section--soft" aria-labelledby="det-h">
+  <div class="container">
+    <h2 class="h2 details__heading" id="det-h">In elk detail</h2>
+    <div class="details__grid">
+      <figure class="details__item reveal">
+        <div class="details__media"><img class="cover" src="img/det-braid.webp" width="1000" height="1150" alt="Cognac gevlochten leer van dichtbij" loading="lazy"></div>
+        <figcaption><h3 class="details__title">Italiaans leer</h3><p>Streng over streng met de hand gevlochten tot een vaste vlecht van 10 mm.</p></figcaption>
+      </figure>
+      <figure class="details__item reveal">
+        <div class="details__media"><img class="cover" src="img/det-clasp.webp" width="1000" height="800" alt="Edelstalen sluiting op zwart gevlochten leer" loading="lazy"></div>
+        <figcaption><h3 class="details__title">Edelstalen sluiting</h3><p>De beste en makkelijkste sloten. Even kijken hoe het gaat, daarna draagt het als vanzelf.</p><a class="link-arrow" href="https://www.dimaschi.nl/c-5053925/openen-armband/">Zo opent u het slot <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></figcaption>
+      </figure>
+      <figure class="details__item reveal">
+        <div class="details__media"><img class="cover" src="img/det-bead.webp" width="1000" height="800" alt="Een kraal tijgeroog van dichtbij" loading="lazy"></div>
+        <figcaption><h3 class="details__title">Echte natuursteen</h3><p>100% natuur- of halfedelsteen. Elke kraal heeft zijn eigen tekening.</p></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Twee banners -->
+<section class="section" aria-label="Shop per materiaal">
+  <div class="container split">
+    <a class="split__item reveal" href="https://www.dimaschi.nl/">
+      <img class="cover" src="img/tile-leer.webp" width="1000" height="1080" alt="Zwarte leren armband" loading="lazy">
+      <div class="split__content"><h2 class="split__title">Leren armbanden</h2><p>Italiaans leer met zilver- of goudkleurig edelstaal.</p><span class="btn btn--light">Bekijk alles</span></div>
+    </a>
+    <a class="split__item reveal" href="https://www.dimaschi.nl/c-5053921/natuurstenen-armbanden/">
+      <img class="cover" src="img/tile-steen.webp" width="1000" height="1080" alt="Armband van tijgeroog" loading="lazy">
+      <div class="split__content"><h2 class="split__title">Natuursteen</h2><p>Onyx, tijgeroog, lavasteen en meer, alleen topkwaliteit.</p><span class="btn btn--light">Bekijk alles</span></div>
+    </a>
+  </div>
+</section>
+
+<!-- 8. Vragen -->
+<section class="section" aria-labelledby="faq-h">
+  <div class="container narrow">
+    <h2 class="h2 center" id="faq-h">Goed om te weten</h2>
+    <div class="accordion">
+      <details open><summary>Hoe meet ik mijn pols? <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></summary><div class="rte"><p>Leg een touwtje of lintje om uw pols, niet te strak. Neem de twee uiteinden samen, leg ze langs een liniaal en lees af. Tel er niets bij op: geef die maat door, dan maken wij hem passend. <a href="https://www.dimaschi.nl/c-5053924/polsmaat-meten/">Bekijk de voorbeelden</a>.</p></div></details>
+      <details><summary>Hoe open ik het slot? <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></summary><div class="rte"><p>We werken met de beste en makkelijkste sloten. Als u eenmaal weet hoe ze opengaan, is het een plezier om te dragen. <a href="https://www.dimaschi.nl/c-5053925/openen-armband/">Zo opent u het slot</a>.</p></div></details>
+      <details><summary>Verzenden en retourneren <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></summary><div class="rte"><p>De voorwaarden staan in de webwinkel. Twijfelt u, mail ons gerust op <a href="mailto:info@dimaschi.nl">info@dimaschi.nl</a>.</p></div></details>
+      <details><summary>Riemen op lengte <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></summary><div class="rte"><p>Echt leer uit één huid, 45 mm breed, met krokoprint in cognac, blauw, groen, donkerbruin en zwart. In hele lengtes en op maat gemaakt, € 59,95. <a href="https://www.dimaschi.nl/a-67008982/riemen/heren-riem-45mm-blauw/">Bekijk de riemen</a>.</p></div></details>
+      <details><summary>Cadeaubon en Di Donne <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></summary><div class="rte"><p>Weet u zijn maat niet? Geef een cadeaubon, dan geeft hij die zelf door. Voor haar is er Di Donne, onze dameslijn met hetzelfde handwerk. <a href="https://www.dimaschi.nl/">Naar de webwinkel</a>.</p></div></details>
+    </div>
   </div>
 </section>
 
 <!-- 9. De winkel -->
-<section class="visit" id="winkel" aria-labelledby="visit-h">
-  <img class="visit__img" src="img/scene.webp" width="2400" height="1350" loading="lazy" alt="Drie armbanden op een donkere ondergrond: zwart leer, onyx en blauw leer">
-  <div class="visit__card reveal">
-    <h2 class="visit__h" id="visit-h">Kom langs</h2>
-    <p>Winkel en atelier<br>Westerwater 20–22<br>2651 JN Berkel en Rodenrijs</p>
-    <p><a href="mailto:info@dimaschi.nl">info@dimaschi.nl</a></p>
-    <a class="btn btn--dark btn--block" href="https://www.openstreetmap.org/search?query=Westerwater%2020%2C%202651%20JN%20Berkel%20en%20Rodenrijs">Plan uw route</a>
+<section class="section section--soft" id="winkel" aria-labelledby="visit-h">
+  <div class="container story__grid story--reverse">
+    <div class="story__media reveal"><img class="cover" src="img/visit.webp" width="1200" height="1500" alt="Drie armbanden: blauw leer, onyx en cognac leer" loading="lazy"></div>
+    <div class="story__text reveal">
+      <p class="showcase__eyebrow">Winkel en atelier</p>
+      <h2 class="h1" id="visit-h">Kom langs in Berkel</h2>
+      <div class="rte"><p>In de winkel meten we samen uw pols, en kiest u uw leer of steen in het echt.</p></div>
+      <ul class="visit__list">
+        <li><span class="muted">Adres</span>Westerwater 20–22, 2651 JN Berkel en Rodenrijs</li>
+        <li><span class="muted">E-mail</span><a href="mailto:info@dimaschi.nl">info@dimaschi.nl</a></li>
+      </ul>
+      <a class="btn btn--dark btn--lg" href="https://www.openstreetmap.org/search?query=Westerwater%2020%2C%202651%20JN%20Berkel%20en%20Rodenrijs">Plan uw route</a>
+    </div>
   </div>
 </section>
 
 </main>
-</div>
 
 <footer class="footer">
-  <div class="footer__cols">
-    <div><p>Di Maschi</p><p class="soft">Westerwater 20–22<br>2651 JN Berkel en Rodenrijs</p></div>
-    <nav aria-label="Pagina"><p>Op deze pagina</p><a class="soft" href="#lusso">Lusso</a><a class="soft" href="#op-maat">Op maat</a><a class="soft" href="#collectie">Collectie</a><a class="soft" href="#winkel">Winkel</a></nav>
-    <nav aria-label="Webwinkel"><p>Webwinkel</p><a class="soft" href="https://www.dimaschi.nl/">Alle sieraden</a><a class="soft" href="https://www.dimaschi.nl/c-5053921/natuurstenen-armbanden/">Natuursteen</a><a class="soft" href="https://www.dimaschi.nl/c-5706657/over-ons/">Over ons</a></nav>
-    <div><p>Contact</p><a class="soft" href="mailto:info@dimaschi.nl">info@dimaschi.nl</a></div>
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <p class="logo logo--footer">Di Maschi</p>
+        <p>Handgemaakte herensieraden van Italiaans leer, natuursteen en edelstaal. Voor de man van nú.</p>
+      </div>
+      <div class="footer__cols">
+        <div class="footer__col"><p class="footer__h">Collectie</p><ul><li><a href="https://www.dimaschi.nl/">Leren armbanden</a></li><li><a href="https://www.dimaschi.nl/c-5053921/natuurstenen-armbanden/">Natuursteen</a></li><li><a href="https://www.dimaschi.nl/a-67008982/riemen/heren-riem-45mm-blauw/">Riemen</a></li><li><a href="https://www.dimaschi.nl/">Cadeaubon</a></li></ul></div>
+        <div class="footer__col"><p class="footer__h">Service</p><ul><li><a href="https://www.dimaschi.nl/c-5053924/polsmaat-meten/">Polsmaat meten</a></li><li><a href="https://www.dimaschi.nl/c-5053925/openen-armband/">Armband openen</a></li><li><a href="https://www.dimaschi.nl/">Verzenden en retour</a></li></ul></div>
+        <div class="footer__col"><p class="footer__h">Di Maschi</p><ul><li><a href="https://www.dimaschi.nl/c-5706657/over-ons/">Over ons</a></li><li><a href="#winkel">Winkel</a></li><li><a href="mailto:info@dimaschi.nl">info@dimaschi.nl</a></li></ul></div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__copy">© 2019–2026 Di Maschi · Westerwater 20–22, Berkel en Rodenrijs</p>
+      <p class="footer__copy">Productbeelden zijn renders</p>
+    </div>
   </div>
-  <p class="footer__name js-foot" aria-hidden="true">Di Maschi</p>
-  <p class="footer__legal small">© 2019–2026 Di Maschi · Handgemaakt in Berkel en Rodenrijs · Productbeelden zijn renders</p>
 </footer>
 
 <script src="js/main.js"></script>
