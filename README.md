@@ -1,5 +1,7 @@
 # Di Maschi — redesign
 
+**Live site: [terryjansen.github.io/dimaschi-redesign](https://terryjansen.github.io/dimaschi-redesign/)**
+
 Statische site (HTML, CSS, JavaScript), zonder build-stap en zonder externe diensten: het lettertype (Cardo, OFL) staan in `fonts/`, er worden geen Google Fonts of andere Amerikaanse CDN's geladen.
 
 - `index.html` — de pagina
